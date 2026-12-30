@@ -1,0 +1,32 @@
+VSVersionInfo(
+  ffi=FixedFileInfo(
+    filevers=(1, 0, 0, 0),
+    prodvers=(1, 0, 0, 0),
+    mask=0x3f,
+    flags=0x0,
+    OS=0x40004,
+    fileType=0x1,
+    subtype=0x0,
+    date=(0, 0)
+  ),
+  kids=[
+    StringFileInfo(
+      [
+        StringTable(
+          u'080404b0',
+          [
+            StringStruct(u'CompanyName', u'VitaPKGDecryptor (open-source homebrew tool)'),
+            StringStruct(u'FileDescription', u'PS Vita PKG 解密工具（pkg2zip + psvdec）'),
+            StringStruct(u'FileVersion', u'1.0.0'),
+            StringStruct(u'InternalName', u'VitaPKGDecryptor'),
+            StringStruct(u'LegalCopyright', u'Free software. Bundled components keep their own licenses.'),
+            StringStruct(u'OriginalFilename', u'VitaPKGDecryptor.exe'),
+            StringStruct(u'ProductName', u'VitaPKGDecryptor'),
+            StringStruct(u'ProductVersion', u'1.0.0')
+          ]
+        )
+      ]
+    ),
+    VarFileInfo([VarStruct(u'Translation', [2052, 1200])])
+  ]
+)

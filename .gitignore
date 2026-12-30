@@ -1,0 +1,12 @@
+# Python caches / test artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# PyInstaller intermediate build directory
+vitapkg_tool/build/
+
+# Local diagnostics / temp files
+diag_tools/
+diag_backup/
+*.log
