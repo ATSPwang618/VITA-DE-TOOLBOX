@@ -27,6 +27,23 @@
 5. 按需勾选选项，点击 **开始解密**。
 6. 完成后点击 **打开输出目录**，或按弹窗提示把成品装到 PS Vita。
 
+## PKG 查询/下载与 zRIF 查询
+
+> 以下站点为第三方社区查询入口，与本项目无隶属关系。请仅查询、下载和转换你本人合法购买并拥有授权的游戏，并自行确认所在地区的法律法规与平台条款。
+
+### 查询 / 下载 PKG
+
+- **地址 1（NoPayStation 搜索）**：<https://www.nopaystation.com/search?query=&platform=psv&category=game&limit=10&orderBy=completionDate&sort=DESC&missing=Show>
+- **地址 2（PSVitaAlive）**：<https://vegettosan.github.io/PSVitaAlive/>
+
+### 根据 PKG 的 Title ID 查询 zRIF 代码
+
+1. 先确认你的 PKG 对应的 **Title ID**（本工具解包日志里也会显示，例如 `PCSG00299`）。
+2. 打开下面的 NoPayStation 搜索页面，在搜索框中输入该 Title ID 查询对应的游戏条目。
+3. 在对应条目中查看并复制该游戏的 **zRIF** 代码，然后粘贴到本工具的「zRIF 密钥」输入框即可开始解密。
+
+**游戏 zRIF 代码查询**：<https://www.nopaystation.com/search?query=&platform=psv&category=game&limit=10&orderBy=completionDate&sort=DESC&missing=Show>
+
 ### 选项说明
 
 | 选项 | 默认 | 说明 |
